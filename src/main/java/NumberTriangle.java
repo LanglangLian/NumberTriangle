@@ -153,7 +153,6 @@ public class NumberTriangle {
             }
 
             preRow = nodes;
-            //read the next line
             line = br.readLine();
         }
         br.close();
